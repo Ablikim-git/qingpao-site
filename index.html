@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>青跑 · 路线模拟工具</title>
+<meta name="description" content="青跑是一款面向路线测试与出行演示的模拟工具，支持地图路线规划、移动速度调节、常用路线收藏，帮助开发者与测试人员高效验证轨迹相关逻辑。">
+<meta name="keywords" content="青跑,路线模拟,轨迹测试,出行演示,地图工具,Android">
+<meta property="og:title" content="青跑 · 路线模拟工具">
+<meta property="og:description" content="规划路线、调节速度、回放轨迹，一款专注路线测试的轻量工具。">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/icon-320.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="index.html">
+      <img src="assets/icon-320.png" alt="青跑">
+      青跑
+    </a>
+    <nav class="nav-links">
+      <a href="#features">功能</a>
+      <a href="#how">使用方式</a>
+      <a href="#faq">常见问题</a>
+      <a href="privacy.html">隐私政策</a>
+    </nav>
+    <!-- 下载地址：拿到最终 APK 链接后替换下方 href -->
+    <a class="btn btn-primary" href="#download">下载应用</a>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="badge"><span class="dot"></span> 最新版本 1.0.7 已发布</span>
+      <h1>把路线<br><span class="grad">跑</span>成你想要的样子</h1>
+      <p class="lede">
+        青跑是一款轻量的路线模拟工具。在地图上规划起点与终点，按设定速度回放整条轨迹，
+        让路线测试、出行演示和轨迹调试变得直观可控。
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#download">立即下载 APK</a>
+        <a class="btn btn-ghost" href="#features">了解功能</a>
+      </div>
+      <div class="hero-meta">
+        <div><strong>1.0.7</strong>当前版本</div>
+        <div><strong>74.5 MB</strong>安装包大小</div>
+        <div><strong>Android 7.0+</strong>系统要求</div>
+      </div>
+    </div>
+
+    <div class="phone-stage">
+      <div class="glow"></div>
+      <div class="phone">
+        <div class="phone-top"><span>9:41</span><span>青跑</span><span>100%</span></div>
+        <div class="phone-screen">
+          <svg class="route-line" viewBox="0 0 240 420" fill="none" preserveAspectRatio="none">
+            <path d="M40 360 C 70 300, 40 250, 90 210 S 160 170, 150 120 S 190 70, 200 50"
+                  stroke="url(#g1)" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 9"/>
+            <defs>
+              <linearGradient id="g1" x1="0" y1="420" x2="240" y2="0">
+                <stop stop-color="#2563EB"/><stop offset="1" stop-color="#22D3EE"/>
+              </linearGradient>
+            </defs>
+          </svg>
+          <div class="pin" style="left:44px; bottom:128px;"><span class="p"></span><span>起点</span></div>
+          <div class="pin" style="right:14px; top:44px;"><span class="p" style="background:#F472B6;box-shadow:0 0 0 4px rgba(244,114,182,.2)"></span><span>终点</span></div>
+          <div class="pin" style="left:96px; top:196px;"><span class="p" style="background:#FBBF24;box-shadow:0 0 0 4px rgba(251,191,36,.22)"></span><span>2.4 km</span></div>
+          <div class="stat-card">
+            <div class="stat-row">
+              <div><b>3.86 km</b>路线总长</div>
+              <div><b>18 min</b>预计用时</div>
+              <div><b>4.2 m/s</b>当前速度</div>
+            </div>
+            <div class="bar"><i></i></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-kicker">Features</div>
+      <h2>为路线测试而做的工具</h2>
+      <p>不做花哨的功能堆砌，只把路线模拟这件事做扎实：选得准、跑得稳、调得快。</p>
+    </div>
+
+    <div class="grid">
+      <article class="card reveal">
+        <div class="icon-box">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <h3>地图选点规划</h3>
+        <p>搜索地址或在地图上直接点选起终点，实时计算路线长度与预计用时，支持步行与骑行两种模式。</p>
+      </article>
+
+      <article class="card reveal">
+        <div class="icon-box">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>
+        </div>
+        <h3>速度实时可调</h3>
+        <p>运行过程中随时调整移动速度，滑块下拉即刻生效，无需中断任务重新开始。</p>
+      </article>
+
+      <article class="card reveal">
+        <div class="icon-box">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.6 5.6 6.1.8-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6L3.3 9.4l6.1-.8L12 3Z"/></svg>
+        </div>
+        <h3>常用路线收藏</h3>
+        <p>把反复使用的路线存进收藏夹，下次一键调出，不必重新搜索与选点。</p>
+      </article>
+
+      <article class="card reveal">
+        <div class="icon-box">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z"/></svg>
+        </div>
+        <h3>深色模式</h3>
+        <p>普通、深色、跟随系统三档可选，地图同步切换夜间配色，夜间使用不刺眼。</p>
+      </article>
+
+      <article class="card reveal">
+        <div class="icon-box">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 3v6h-6"/></svg>
+        </div>
+        <h3>自动检查更新</h3>
+        <p>启动时静默检查新版本，发现更新直接提示下载地址与提取码，不用手动找安装包。</p>
+      </article>
+
+      <article class="card reveal">
+        <div class="icon-box">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></svg>
+        </div>
+        <h3>反馈直达开发者</h3>
+        <p>登录后可直接在应用内提交问题与建议，选择问题类型并描述现象，开发者本人会收到。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="soft">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-kicker">How it works</div>
+      <h2>三步开始一次路线模拟</h2>
+      <p>从打开应用到轨迹开始回放，平均不到一分钟。</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <h3>选起点与终点</h3>
+        <p>在搜索框输入地点名称，或直接在地图上长按取点，系统自动规划路线并给出距离与用时。</p>
+      </div>
+      <div class="step reveal">
+        <h3>设定移动速度</h3>
+        <p>步行、骑行或自定义速度，滑动调节即可。运行中也能随时改，改动立即作用于当前任务。</p>
+      </div>
+      <div class="step reveal">
+        <h3>开始并观察轨迹</h3>
+        <p>点击开始，路线沿设定速度推进。悬浮窗显示进度与速度，点停止立即结束并还原状态。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-kicker">FAQ</div>
+      <h2>常见问题</h2>
+    </div>
+    <div class="faq">
+      <details class="reveal">
+        <summary>青跑是做什么用的？</summary>
+        <p>青跑用于路线与轨迹相关的测试和演示。开发者可以用它验证基于位置的功能逻辑，普通用户可以用它预演出行路线、了解行程节奏。它不提供任何商业化跑腿、代打卡类服务。</p>
+      </details>
+      <details class="reveal">
+        <summary>使用前需要准备什么？</summary>
+        <p>Android 7.0 及以上系统，并授予定位、后台运行与悬浮窗权限。首次使用时需在系统「开发者选项 - 选择模拟位置信息应用」中选中青跑，否则无法写入位置数据。应用内会给出引导。</p>
+      </details>
+      <details class="reveal">
+        <summary>停止后会不会影响真实的定位？</summary>
+        <p>不会。青跑只在任务运行期间接管位置数据，点击停止会立即释放并恢复系统原生定位。即使进程被系统回收，下次启动时也会自动清理残留状态。</p>
+      </details>
+      <details class="reveal">
+        <summary>怎么获取新版本？</summary>
+        <p>应用启动时会自动检查更新，也可以在「我的 - 版本更新」里手动检查。发现新版本会显示更新内容、安装包大小与下载提取码。</p>
+      </details>
+      <details class="reveal">
+        <summary>遇到问题怎么反馈？</summary>
+        <p>登录后在「我的 - 问题与反馈」中提交，选择问题类型并描述具体情况，也可以直接发邮件到 <a href="mailto:aris139@qq.com">aris139@qq.com</a>。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="download">
+  <div class="wrap">
+    <div class="cta reveal">
+      <h2>现在就开始你的第一条路线</h2>
+      <p>安装包约 74.5 MB，支持 Android 7.0 及以上系统。下载后如提示未知来源应用，请在系统设置中允许安装。</p>
+      <!-- TODO: 替换为蓝奏云或 Gist 的最终下载地址 -->
+      <a class="btn btn-primary" href="https://gist.github.com/" target="_blank" rel="noopener">获取安装包</a>
+      <a class="btn btn-ghost" href="mailto:aris139@qq.com" style="margin-left:10px">联系开发者</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="brand" href="index.html">
+          <img src="assets/icon-320.png" alt="青跑">
+          青跑
+        </a>
+        <p>一款专注路线模拟与轨迹测试的轻量工具，由个人开发者独立设计与维护。</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>产品</h4>
+          <a href="#features">功能特性</a>
+          <a href="#how">使用方式</a>
+          <a href="#faq">常见问题</a>
+        </div>
+        <div class="foot-col">
+          <h4>条款</h4>
+          <a href="privacy.html">隐私政策</a>
+          <a href="terms.html">用户协议</a>
+        </div>
+        <div class="foot-col">
+          <h4>联系</h4>
+          <a href="mailto:aris139@qq.com">aris139@qq.com</a>
+          <span>工作日 24 小时内回复</span>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 青跑 · 保留所有权利</span>
+      <span>本站为个人开发者产品官网</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var items = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window)) {
+    items.forEach(function (el) { el.classList.add('in'); });
+    return;
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  items.forEach(function (el, i) {
+    el.style.transitionDelay = (i % 3) * 70 + 'ms';
+    io.observe(el);
+  });
+})();
+</script>
+</body>
+</html>
